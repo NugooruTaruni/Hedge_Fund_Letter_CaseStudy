@@ -1,0 +1,39 @@
+{
+  "total_letters": 7,
+  "managers": [
+    "Alluvial Capital Management"
+  ],
+  "date_range": [
+    "2024",
+    "2025"
+  ],
+  "avg_sentiment": 0.11346784540959133,
+  "avg_overconfidence": 1.6775047092664175,
+  "top_correlations": [
+    {
+      "feature": "sp500_alpha",
+      "sp500_alpha_corr": 1.0,
+      "russell_alpha_corr": 0.9344706087611075
+    },
+    {
+      "feature": "russell2000_alpha",
+      "sp500_alpha_corr": 0.9344706087611075,
+      "russell_alpha_corr": 1.0
+    },
+    {
+      "feature": "sentiment_polarity",
+      "sp500_alpha_corr": 0.7346939183319828,
+      "russell_alpha_corr": 0.7614944495305013
+    },
+    {
+      "feature": "sentiment_score",
+      "sp500_alpha_corr": 0.7346939183319828,
+      "russell_alpha_corr": 0.7614944495305013
+    },
+    {
+      "feature": "optimism_rate",
+      "sp500_alpha_corr": -0.5763169756358062,
+      "russell_alpha_corr": -0.6503858678840682
+    }
+  ]
+}
