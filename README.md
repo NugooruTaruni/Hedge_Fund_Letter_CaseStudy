@@ -105,14 +105,14 @@ outputs/
 
 ## Linguistic Analysis (R Implementation)
 
-### 🚀 R Analysis Setup
+### R Analysis Setup
 
 **Note**: The following R analysis examples are **bonus implementations** we created as demonstrations. They were not part of the original pipeline requirements but show how to analyze the processed data.
 
 1. **Install R & RStudio**: https://cran.r-project.org/ + https://posit.co/download/rstudio-desktop/
 2. **Run complete analysis**: `source("hedge_fund_analysis.R")` in RStudio
 
-### 📊 Example Analysis Results (Bonus)
+### Example Analysis Results (Bonus)
 
 We ran a comprehensive R analysis on **7 Alluvial Capital Management letters (2024-2025)** with these key findings:
 
@@ -154,7 +154,7 @@ We ran a comprehensive R analysis on **7 Alluvial Capital Management letters (20
 - `analysis_output/r_time_series_analysis.png` - Time series plots
 - `analysis_output/r_word_frequency_analysis.png` - Word cloud
 
-### 🔍 R Analysis Components (Bonus)
+### R Analysis Components (Bonus)
 
 #### Sentiment Analysis
 - Uses Bing sentiment lexicon
@@ -176,7 +176,7 @@ We ran a comprehensive R analysis on **7 Alluvial Capital Management letters (20
 - **Negative correlation**: Overconfidence may signal worse performance
 - **Strongest predictor**: Sentiment score (+0.76 correlation with Russell alpha)
 
-## 🎯 Insights & Implications (Bonus Analysis)
+## Insights & Implications (Bonus Analysis)
 
 ### For Investment Analysis
 - **Sentiment as leading indicator**: Positive language precedes better performance
@@ -188,14 +188,14 @@ We ran a comprehensive R analysis on **7 Alluvial Capital Management letters (20
 - **Quarterly patterns**: Confidence peaks in Q1, sentiment varies by quarter
 - **Performance signaling**: Language patterns correlate with alpha generation
 
-## 🛠 R Technical Details (Bonus)
+## R Technical Details (Bonus)
 
 - **Text Processing**: tidytext + tm packages
 - **Sentiment**: Bing lexicon (binary classification)
 - **Visualization**: ggplot2 + corrplot + wordcloud
 - **Statistics**: Correlation analysis + time-series
 
-## 📝 Next Steps for Analysis (Bonus)
+## Next Steps for Analysis (Bonus)
 
 1. **Scale analysis** to more managers and time periods
 2. **Add more linguistic features** (LIWC categories, readability scores)
@@ -262,7 +262,5 @@ For questions or issues:
 - Check the troubleshooting section in each code cell
 - Verify all dependencies are installed correctly
 - Ensure stable internet connection for web scraping
-
----
 
 **Created for hedge fund performance analysis through linguistic pattern recognition.**
